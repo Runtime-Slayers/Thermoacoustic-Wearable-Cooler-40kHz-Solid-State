@@ -1,0 +1,77 @@
+{
+  "gas_properties": {
+    "Helium": {
+      "rho_kg_m3": 0.1625,
+      "cp_J_kgK": 5193.0,
+      "gamma": 1.667,
+      "c_sound_m_s": 1007.0,
+      "viscosity_uPas": 19.9,
+      "k_W_mK": 0.1513,
+      "source": "NIST WebBook CID 23987 (He) doi:10.18434/T4D303"
+    },
+    "Air": {
+      "rho_kg_m3": 1.177,
+      "cp_J_kgK": 1007.0,
+      "gamma": 1.4,
+      "c_sound_m_s": 347.2,
+      "viscosity_uPas": 18.5,
+      "k_W_mK": 0.02625,
+      "source": "NIST WebBook Air doi:10.18434/T4D303"
+    }
+  },
+  "rott_design": {
+    "Helium": {
+      "source": "Rott 1980 Z Angew Math Phys 31:144; Swift 2002 ASA; Garrett 2004 JASA 116:1953",
+      "resonator_length_cm": 0.637,
+      "delta_k_um": 37.773,
+      "COP_Carnot": 14.5,
+      "COP_actual": 3.625,
+      "drive_ratio_pct": 1.225,
+      "input_power_W": 0.276
+    },
+    "Air": {
+      "source": "Rott 1980 Z Angew Math Phys 31:144; Swift 2002 ASA; Garrett 2004 JASA 116:1953",
+      "resonator_length_cm": 0.217,
+      "delta_k_um": 13.276,
+      "COP_Carnot": 14.5,
+      "COP_actual": 3.625,
+      "drive_ratio_pct": 3.245,
+      "input_power_W": 0.276
+    }
+  },
+  "published_devices": {
+    "source": "Swift 1988 JASA 84:1145; Garrett 2004 JASA 116:1953; Symko 2004 Microelectron J 35:185",
+    "devices": {
+      "Swift 1988 (LANL standing wave)": {
+        "Q_W": 500,
+        "COP_Carnot_frac": 0.2,
+        "f_Hz": 100,
+        "Scale": "Large"
+      },
+      "Garrett 2004 (Shipboard TACR)": {
+        "Q_W": 400,
+        "COP_Carnot_frac": 0.19,
+        "f_Hz": 65,
+        "Scale": "Large"
+      },
+      "Symko 2004 (miniature TA)": {
+        "Q_W": 1.0,
+        "COP_Carnot_frac": 0.08,
+        "f_Hz": 4000,
+        "Scale": "small"
+      },
+      "Poignand 2011 (miniature)": {
+        "Q_W": 0.8,
+        "COP_Carnot_frac": 0.12,
+        "f_Hz": 3500,
+        "Scale": "small"
+      },
+      "This design (wearable target)": {
+        "Q_W": 1.0,
+        "COP_Carnot_frac": 0.25,
+        "f_Hz": 40000,
+        "Scale": "wearable"
+      }
+    }
+  }
+}
